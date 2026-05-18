@@ -1,4 +1,4 @@
-# Vertex Cover — Problema NP-Completo
+# Vertex Cover
 
 
 Implementação do problema **Vertex Cover** em Python, sem dependências externas.
@@ -8,10 +8,12 @@ Pâmela Baron, Dereck Conink, Andressa Lopes
 
 ---
 
-## O Problema
+## Problema
 
-Dado um grafo **G = (V, E)**, encontrar o **menor conjunto de vértices S ⊆ V** tal que toda aresta **(u, v) ∈ E** tenha pelo menos um de seus extremos em **S**.
-
+Dado um grafo, o objetivo é encontrar o menor conjunto de vértices capaz de 
+“cobrir” todas as arestas, ou seja, toda aresta deve tocar pelo menos um vértice 
+escolhido. Pode representar monitoramento de redes, segurança e cobertura de 
+conexões. 
 ---
 
 ## Estrutura do Projeto
